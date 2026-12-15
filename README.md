@@ -10,13 +10,11 @@
 
 ---
 
-### HSgod
-
 Software engineer based in Poland — building low-level systems software, graphics & frame-generation pipelines, and standalone `.elf` payloads for jailbroken PlayStation 5 consoles.
 
 #### Focus
 
-- **Systems Engineering** — C & x86-64 assembly, resident daemons, self-injecting modules & standalone `.elf` payloads
+- **Systems Engineering** — C & x86-64 assembly, resident daemons, self-injecting modules
 - **Graphics & Rendering** — FPS unlocking, VRR/LFC tuning, upscaler bridges (FSR 3.1 / FSR4 / PSSR), open frame generation & `libps5vk`
 - **Reverse Engineering & Runtime Patching** — binary analysis, signature scanning, GOT hooking, x86-64 detour trampolines & firmware-level integration
 
